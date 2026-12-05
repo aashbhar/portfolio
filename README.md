@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio website: https://aashbhar.github.io/portfolio/
+Personal portfolio website: https://aashbhar.github.io/portfolio-2/
 
 ## What I changed
 
